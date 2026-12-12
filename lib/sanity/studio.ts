@@ -1,5 +1,5 @@
 import { defineConfig } from "sanity";
-import { deskTool } from "sanity/desk";
+import { structureTool } from "sanity/structure";
 import { codeInput } from "@sanity/code-input";
 
 import { config } from "./config";
@@ -10,7 +10,7 @@ export const studioConfig = defineConfig({
   dataset: config.dataset,
   apiVersion: config.apiVersion,
   title: process.env.NEXT_PUBLIC_SANITY_PROJECT_TITLE || "alvar.dev",
-  plugins: [deskTool(), codeInput()],
+  plugins: [structureTool(), codeInput()],
   env: {
     development: {
       plugins: ["@sanity/vision"],
