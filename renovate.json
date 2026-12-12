@@ -24,12 +24,7 @@
       "matchUpdateTypes": ["major"]
     },
     {
-      "packagePatterns": [
-        "sanity",
-        "^@sanity/",
-        "sanity-plugin-*",
-        "next-sanity"
-      ],
+      "packagePatterns": ["sanity", "^@sanity/", "sanity-plugin-*", "next-sanity"],
       "groupName": "Sanity packages",
       "enabled": true,
       "rangeStrategy": "update-lockfile",
