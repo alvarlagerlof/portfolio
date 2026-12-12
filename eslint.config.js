@@ -17,6 +17,14 @@ export default [
   })),
   {
     files: ["**/*.ts", "**/*.tsx"],
+    languageOptions: {
+      parserOptions: {
+        projectService: { EXPERIMENTAL_backend: "tsgo" },
+      },
+    },
+  },
+  {
+    files: ["**/*.ts", "**/*.tsx"],
     plugins: {
       react: reactPlugin,
       "react-hooks": hooksPlugin,
