@@ -8,7 +8,9 @@
   "vulnerabilityAlerts": {
     "schedule": null
   },
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
