@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@portabletext/react": "8.0.2",
-    "@sanity/code-input": "8.0.1",
+    "@sanity/code-input": "8.0.2",
     "@tailwindcss/typography": "0.5.20",
     "@vercel/og": "1.0.3",
     "bright": "1.0.0",
@@ -22,7 +22,7 @@
     "next-sanity-image": "6.2.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanity": "7.0.0",
+    "sanity": "7.1.0",
     "styled-components": "6.7.0"
   },
   "devDependencies": {
