@@ -11,7 +11,7 @@
     "format": "prettier . --check"
   },
   "dependencies": {
-    "@portabletext/react": "8.0.2",
+    "@portabletext/react": "8.0.3",
     "@sanity/code-input": "8.0.2",
     "@tailwindcss/typography": "0.5.20",
     "@vercel/og": "1.4.0",

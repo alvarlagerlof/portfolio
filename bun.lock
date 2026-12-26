@@ -5,7 +5,7 @@
     "": {
       "name": "portfolio",
       "dependencies": {
-        "@portabletext/react": "8.0.2",
+        "@portabletext/react": "8.0.3",
         "@sanity/code-input": "8.0.2",
         "@tailwindcss/typography": "0.5.20",
         "@vercel/og": "1.4.0",
@@ -709,7 +709,7 @@
 
     "@portabletext/plugin-typography": ["@portabletext/plugin-typography@9.0.32", "", { "dependencies": { "@portabletext/plugin-input-rule": "^7.0.32" }, "peerDependencies": { "@portabletext/editor": "^8.3.0", "react": "^19.2" } }, "sha512-ILm/EM501c2Yiq5neroC/PZzgQeFA6cOOL5/o7ePuTZpijSMSIScBj3zi+Im/XD0aZg+bW244u1GJ18X3NwKZw=="],
 
-    "@portabletext/react": ["@portabletext/react@8.0.2", "", { "dependencies": { "@portabletext/toolkit": "^6.1.1", "@portabletext/types": "^4.0.3" }, "peerDependencies": { "react": "^19" } }, "sha512-D825eu342QAQ379bzUXcSR1XGfwRtORsVZaAA86JCKLlShKjELUedzyd0r2B+FBsD4iJsJELKLwTQFglGdL+tw=="],
+    "@portabletext/react": ["@portabletext/react@8.0.3", "", { "dependencies": { "@portabletext/toolkit": "^6.1.1", "@portabletext/types": "^4.0.3" }, "peerDependencies": { "react": "^19" } }, "sha512-jbY0YJP32by9iDCCNBMkby4Kitr8NlMpltpGUZDHZyFGJBReGTr7Uthi9nufjKH/G/aXl2j0aa8yF9xxHODkig=="],
 
     "@portabletext/repair": ["@portabletext/repair@1.0.6", "", { "dependencies": { "@portabletext/patches": "^4.0.0", "@portabletext/schema": "^3.1.2" } }, "sha512-T5n1lC4I3qv/u04jjfXctnQSxIU8hcW9Le8DkU63dK40XzJC05l0dap2kwpjeo/8ohqzjbLmDtQvwT6wJygAmQ=="],
 
